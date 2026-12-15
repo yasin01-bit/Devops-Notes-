@@ -12,6 +12,17 @@ For example:
 
 - `#!` identifies the line as a shebang.
 - `/bin/bash` tells the system to use Bash to interpret the script.
+  ## Creating a bash script
+  - create a file example could be touch y.sh
+  - open the text editor by doing the following: vim y.sh
+  - in the text editor write the shebang line: #!/bin/bash
+  - write what i want in my script example: echo " welcome to my bash script"
+  - exit the script by clicking on 'esc' then typing :wq and press enter
+  - then doing cat y.sh to read what is in the script
+  - type chmod +x   y.sh to make i executable
+
+    <img width="390" height="179" alt="image" src="https://github.com/user-attachments/assets/5c533445-7400-4e10-9848-e9e5efb370c1" />
+
 
 ### Practical Example
 
